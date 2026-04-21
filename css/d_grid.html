@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main {
+            width: 100%;
+            height: 100px;
+
+            /* display: grid;
+            grid-template-columns: 100px 100px 100px;
+            grid-template-rows: 100px 100px 100px;
+            align-content: center;
+            column-gap: normal;
+            row-gap: 0px;
+            column-gap: normal;
+            row-gap: 10px; */
+
+            background-color: lightslategray;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+        }
+
+        .main .item {
+            border: solid 1px black;
+            text-align: center;
+            width: 33%;
+            height: 100%;
+
+            /* 
+                1D -> flex -> row
+                2D -> grid -> row + column
+            */
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    </style>
+
+
+</head>
+
+<body>
+
+    <div class="main">
+        <div class="item a1"> home</div>
+        <div class="item a2"> about</div>
+        <div class="item a1"> contact</div>
+    </div>
+
+
+
+
+
+
+</body>
+
+</html>

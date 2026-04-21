@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        :root {
+            /* custom properties or variables */
+            --bg-body: #454040;
+            --txt-color: #aaa;
+            --accent: #393E46;
+            --btn-main: #00ADB5;
+
+            --clr: yellow;
+
+            --def-padding: 1.5rem;
+
+            --defborder: 0.25rem solid #333;
+            --font-size: 1.2rem;
+        }
+
+        h1 {
+            --font-size: 5rem;
+        }
+
+        .hero {
+            font-size: var(--font-size);
+            background: var(--bg-body);
+            color: var(--txt-color);
+
+            border: var(--defborder);
+            padding: var(--def-padding);
+        }
+
+        h1 {
+            font-size: var(--font-size);
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Lorem, ipsum.</h1>
+    <p class="hero">
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Vitae commodi cumque perferendis illum fugit assumenda
+        doloribus ut corporis facere, voluptatibus similique minus.
+    </p>
+</body>
+
+</html>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        :root {
+            --bg-primary: #E8EDF2;
+            --bg-sec: #C2A56D;
+            --body-txt: #2C3947;
+            --body-sec: #547A95;
+        }
+
+        * {
+            margin: 0%;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: var(--body-txt);
+            color: var(--bg-primary);
+            padding: 10px 30px;
+        }
+
+        .left {
+            font-size: max(2vw, 1.2rem);
+        }
+
+        .nav-detail {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit
+        }
+
+        .hero {
+            background-color: var(--body-sec);
+            color: var(--bg-primary);
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            gap: 1rem;
+
+            height: 50vh;
+        }
+
+        .hero-cta {
+            padding: 0.5rem;
+            color: var(--body-txt);
+            background-color: var(--bg-sec);
+            font-size: 1rem;
+            font-weight: bold;
+            border: none;
+            outline: none;
+
+        }
+
+        .about-heading {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem;
+        }
+        .about-para {
+            padding: 1rem;
+            text-align: justify;
+        } 
+        .services-head {
+            
+             padding: 2rem;
+             background-color: rgb(182, 188, 193);
+        }
+        .services-head .head
+        {
+            text-align: center;
+        }
+        .services-content
+        {
+            height:300px;
+            width:70%;
+            margin: 2rem auto;
+            padding:10px;
+            /* background-color: aqua; */
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        .services-child
+        {
+            height:100%;
+            width:30%;
+            border: solid 1px;
+            background-color: white;
+            border-radius: 10px;
+            text-align: center;
+            display: flex;
+            padding:0.5rem ;
+            flex-direction: column;
+            gap: 2rem;
+            font-size:1rem;
+        }
+        footer { 
+            background-color: black;
+            color: white;
+            display: flex;
+            justify-content:center;
+            padding: 1rem ;
+        }
+        
+    </style>
+</head>
+
+<body>
+    <nav>
+        <h1 class="left"> COSMOS CUMPUTER </h1>
+
+        <div class="nav-detail">
+            <a href="right">Home</a>
+            <a href="right">About</a>
+            <a href="right">Service</a>
+            <a href="right">Contact</a>
+        </div>
+    </nav>
+
+    <!-- hero section - start -->
+    <div class="hero">
+        <h1 class="hero-heading">welcome to COSMOS</h1>
+
+        <p class="hero-para">
+            the computer training center in Bhavnagar
+        </p>
+
+        <button class="hero-cta">
+            Learn more
+        </button>
+    </div>
+    <!-- hero section - end -->
+
+    <!-- about us section - start -->
+    <div class="about">
+        <h1 class="about-heading"> About Us </h1>
+        <p class="about-para"> Cosmos computer is well known for providing quality education in the field Managert
+            Office Executive Courses,Hardware\Networking.Mobile Repairing.Spoken English & such
+            different.We Have enhanced quality resources and fully updated courses that help latest technologies; We
+            provide 100% practise knowledge of particuler and commited for creating their bright caree.We also are
+            collaborted with different kinds of oraganization
+            One feature of our company is close working relationships between faculty and students.
+            Quality teaching cannot be confined to the syudy of well eastablished theories but students
+            need practical knowledge of everything. They needs to touch with real world real world. so we our student
+            with a clear vision of the future Repairin,Spoken English & such different corce. We have
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet, commodi. Doloremque nobis ipsam deleniti
+            omnis cum repudiandae alias autem
+
+        </p>
+    </div>
+    <!-- about us section - end -->
+
+    <!-- services section - start --> 
+     <div class="services-head"> 
+        <h1 class="head" > Our Services </h1>
+          <div class="services-content"> 
+        
+        <div class="services-child">
+            <h1>Web Development</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus, debitis vel animi nostrum voluptas temporibus earum esse molestiae ducimus fuga?</p>
+        </div>
+        <div class="services-child">
+            <h1> Mobile application Development</h1>
+            <p> Creative and user- friendly app.</p>
+        </div>
+        <div class="services-child">
+            <h1> Full Stack Development</h1>
+            <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae soluta placeat inventore ad doloremque. Laborum!</p>
+        </div>
+        
+     </div>
+     </div> 
+
+     <footer> 
+        @2024-2025 COSMOS COMPUTER  ALL Right Reserved  
+     </footer>
+   
+     
+
+    <!-- services section - end -->
+</body>
+
+</html>

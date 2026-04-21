@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        :root {
+            --bg-dark: #000;
+            --txt-light: #eee;
+        }
+
+        * {
+            /* * -> universal selector */
+            margin: 0;
+            padding: 0;
+
+            font-family: sans-serif;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        nav {
+            background-color: var(--bg-dark);
+            color: var(--txt-light);
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            padding: .7rem 1rem;
+        }
+
+        .left {
+            text-transform: uppercase;
+            font-size: max(2vw, 1.2rem);
+            font-family: cursive;
+        }
+
+        .link-wrapper {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+
+            text-transform: capitalize;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <h1 class="left">
+            cosmos computer
+        </h1>
+        <div class="link-wrapper">
+            <a href="#">home</a>
+            <a href="#">about</a>
+            <a href="#">services</a>
+            <a href="#">contact</a>
+        </div>
+    </nav>
+
+</body>
+
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- internal css -->
+    <style>
+        .bg-red {
+            background-color: red;
+            color: azure;
+        }
+
+        #id-selector {
+            background-color: blueviolet;
+            color: aliceblue;
+        }
+    </style>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- 
+        selector -> tag, class, id
+        types of css -> inline (style attribute), internal (style tag), external (.css file)
+    -->
+</head>
+
+<body>
+
+    <!-- inline css -->
+    <div style="color: gold; background-color: black;">
+        Lorem, ipsum.
+    </div>
+
+    <div style="color: gold; background-color: black; font-size: 20px;">
+        Lorem, ipsum.
+    </div>
+
+    <p>
+        Lorem ipsum dolor sit.
+    </p>
+    <p class="bg-red">
+        Lorem ipsum dolor sit.
+    </p>
+    <p class="bg-red">
+        Lorem ipsum dolor sit.
+    </p>
+
+    <h1 class="bg-red">
+        Lorem.
+    </h1>
+    <div class="bg-red text-white">
+        Lorem, ipsum.
+    </div>
+
+    <span id="id-selector">
+        Lorem, ipsum.
+    </span>
+    <!-- <p>
+        Lorem ipsum dolor sit amet.
+        <span id="id-selector">
+            Lorem, ipsum.
+        </span>
+        Lorem, ipsum dolor.
+    </p> -->
+
+    <img class="img-1" src="../assests2/img/shoes1.jfif" alt="">
+</body>
+
+</html>
